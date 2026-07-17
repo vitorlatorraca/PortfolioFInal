@@ -50,19 +50,18 @@ const Contact = () => {
     <section className="contact section" id="contact">
       <div className="contact__container container">
         <header className="contact__header">
-          <span className="section__number">04 / contact</span>
-          <h2 className="section__title">let's work together.</h2>
+          <span className="section__number">Contact</span>
+          <h2 className="section__title">Get in touch</h2>
         </header>
 
         <div className="contact__body">
           <div className="contact__info-section">
             <p className="contact__info-lead">
-              I'm open to new projects, freelance work and full-time roles.
-              Drop a message — I'll get back within 48h.
+              Open to roles, freelance and collabs. Reply within 48h.
             </p>
 
             <div className="contact__info-block">
-              <h3 className="contact__info-title">{'// reach out'}</h3>
+              <h3 className="contact__info-title">Reach out</h3>
               <ul className="contact__list">
                 <li>
                   <a
@@ -88,7 +87,7 @@ const Contact = () => {
             </div>
 
             <div className="contact__info-block">
-              <h3 className="contact__info-title">{'// social'}</h3>
+              <h3 className="contact__info-title">Social</h3>
               <ul className="contact__list">
                 <li>
                   <a
@@ -131,7 +130,7 @@ const Contact = () => {
             <form className="contact__form" onSubmit={handleSubmit}>
               <div className="contact__form-group">
                 <label htmlFor="name" className="contact__form-label">
-                  {'// name'}
+                  Name
                 </label>
                 <input
                   type="text"
@@ -147,7 +146,7 @@ const Contact = () => {
 
               <div className="contact__form-group">
                 <label htmlFor="email" className="contact__form-label">
-                  {'// email'}
+                  Email
                 </label>
                 <input
                   type="email"
@@ -163,7 +162,7 @@ const Contact = () => {
 
               <div className="contact__form-group">
                 <label htmlFor="message" className="contact__form-label">
-                  {'// message'}
+                  Message
                 </label>
                 <textarea
                   id="message"
@@ -191,13 +190,13 @@ const Contact = () => {
 
               {submitStatus === 'success' && (
                 <div className="contact__status contact__status--success">
-                  {'// message sent. talk to you soon.'}
+                  Message sent. Talk to you soon.
                 </div>
               )}
 
               {submitStatus === 'error' && (
                 <div className="contact__status contact__status--error">
-                  {'// failed to send. email me directly at vitorlatorraca5@gmail.com'}
+                  Failed to send. Email me directly at vitorlatorraca5@gmail.com
                 </div>
               )}
             </form>

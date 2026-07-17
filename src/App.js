@@ -5,6 +5,9 @@ import Contact from "./components/contact/Contact";
 import Footer from "./components/footer/Footer";
 import Header from "./components/header/Header";
 import Home from "./components/home/Home";
+import ScrollProgress from "./components/ui/ScrollProgress";
+import BackToTop from "./components/ui/BackToTop";
+import TribunaSpotlight from "./components/spotlight/TribunaSpotlight";
 import Work from "./components/work/Work";
 
 const App = () => {
@@ -34,14 +37,17 @@ const App = () => {
 
   return (
     <>
+    <ScrollProgress />
     <Header />
     <main className="main">
       <Home/>
-      <About/>
       <Work/>
+      <TribunaSpotlight/>
+      <About/>
       <Contact />
       <Footer />
     </main>
+    <BackToTop />
     </>
   )
 }

@@ -3,22 +3,20 @@ import './themeToggle.css';
 
 const ThemeToggle = () => {
   const [isDark, setIsDark] = useState(() => {
-    // Check localStorage or system preference
-    const savedTheme = localStorage.getItem('theme');
+    const savedTheme = localStorage.getItem('theme-v2');
     if (savedTheme) {
       return savedTheme === 'dark';
     }
-    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    return false;
   });
 
   useEffect(() => {
-    // Apply theme to document
     if (isDark) {
       document.documentElement.classList.add('dark-theme');
-      localStorage.setItem('theme', 'dark');
+      localStorage.setItem('theme-v2', 'dark');
     } else {
       document.documentElement.classList.remove('dark-theme');
-      localStorage.setItem('theme', 'light');
+      localStorage.setItem('theme-v2', 'light');
     }
   }, [isDark]);
 

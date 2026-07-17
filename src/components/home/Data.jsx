@@ -1,48 +1,62 @@
-import React from 'react';
-import vitorImg from '../../assets/vitor-suit.png';
+import React, { useEffect, useState } from 'react';
+import profilePhoto from '../../assets/profile.jpg';
+import illustrationPhoto from '../../assets/vitor-suit.png';
 
 const Data = () => {
+  const [showIllustration, setShowIllustration] = useState(false);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setShowIllustration((prev) => !prev);
+    }, 5000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <div className="home__hero">
-      <div className="home__data">
-        <span className="home__greeting">{'// hello, world'}</span>
+      <div className="home__copy">
+        <p className="home__masthead">Toronto · Full-stack</p>
 
         <h1 className="home__title">
-          <span className="home__title-line">vitor</span>
-          <span className="home__title-line home__title-line--accent">latorraca.</span>
+          Vitor
+          <span className="home__title-break">Latorraca</span>
         </h1>
 
-        <p className="home__role">
-          full-stack developer / web engineer
-        </p>
-
-        <p className="home__description">
-          Computer Programming graduate. I build web applications with{' '}
-          <span className="home__highlight">React</span>,{' '}
-          <span className="home__highlight">Node.js</span>, and{' '}
-          <span className="home__highlight">MongoDB</span>. I care about clean
-          code, scalable systems, and shipping things that work.
+        <p className="home__lede">
+          Full-stack developer shipping real products — from{' '}
+          <a href="#portfolio" className="home__inline">Tribuna Brasileira</a> to
+          production tools like Kinton Manager.
         </p>
 
         <div className="home__cta-row">
           <a href="#portfolio" className="button">
-            see projects <span className="home__cta-arrow">→</span>
+            View work
           </a>
-          <a href="#about" className="home__inline-link">
-            learn more about me
+          <a href="#contact" className="home__text-link">
+            Contact
           </a>
         </div>
       </div>
 
-      <div className="home__visual">
-        <div className="home__avatar-wrapper">
-          <img src={vitorImg} alt="Vitor Latorraca" className="home__avatar" />
+      <figure className="home__portrait">
+        <div
+          className="home__portrait-frame media-frame media-frame--mat"
+          onMouseEnter={() => setShowIllustration(true)}
+          onMouseLeave={() => setShowIllustration(false)}
+        >
+          <img
+            src={profilePhoto}
+            alt="Vitor Latorraca"
+            className={`home__portrait-img ${!showIllustration ? 'is-active' : ''}`}
+          />
+          <img
+            src={illustrationPhoto}
+            alt="Vitor Latorraca — illustration"
+            className={`home__portrait-img home__portrait-img--alt ${showIllustration ? 'is-active' : ''}`}
+          />
         </div>
-        <div className="home__location">
-          <span className="home__location-bullet">●</span>
-          <span>toronto / canada</span>
-        </div>
-      </div>
+        <figcaption className="home__portrait-cap">Toronto</figcaption>
+      </figure>
     </div>
   );
 };
