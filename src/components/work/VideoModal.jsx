@@ -31,7 +31,7 @@ const VideoModal = ({ videos, isOpen, onClose }) => {
       const videoId = url.split('vimeo.com/')[1]?.split('?')[0];
       return `https://player.vimeo.com/video/${videoId}`;
     }
-    // Se já for uma URL de embed, retorna como está
+    // If it's already an embed URL, return as-is
     if (url.includes('embed') || url.includes('youtube.com/embed') || url.includes('vimeo.com/video')) {
       return url;
     }

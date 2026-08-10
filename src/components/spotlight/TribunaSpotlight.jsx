@@ -9,25 +9,25 @@ import './tribunaSpotlight.css';
 
 const HIGHLIGHTS = [
   {
-    title: 'Feed social',
-    text: 'Arquibancada digital com posts, reações e conversa em tempo real.',
+    title: 'Social feed',
+    text: 'A digital stands experience with posts, reactions and real-time conversation.',
   },
   {
     title: 'Vai e Vem',
-    text: 'Mercado da bola — rumores, votos e opinião da torcida.',
+    text: 'Transfer market — rumors, fan votes and community opinion.',
   },
   {
     title: 'Meu Time',
-    text: 'Hub do clube com elenco, avaliações e cobertura editorial.',
+    text: 'Club hub with roster, ratings and editorial coverage.',
   },
 ];
 
 const GALLERY = [
   { src: shotFeed, label: 'Feed' },
   { src: shotVaiEVem, label: 'Vai e Vem' },
-  { src: shotAvaliacao, label: 'Avaliação' },
-  { src: shotClassificacao, label: 'Tabela' },
-  { src: shotNoticias, label: 'Notícias' },
+  { src: shotAvaliacao, label: 'Ratings' },
+  { src: shotClassificacao, label: 'Standings' },
+  { src: shotNoticias, label: 'News' },
   { src: shotMeuTime, label: 'Meu Time' },
 ];
 
@@ -43,7 +43,7 @@ const TribunaSpotlight = () => {
             <span className="edition__year">2025–26</span>
           </div>
           <h2 className="edition__name">Tribuna Brasileira</h2>
-          <p className="edition__tagline">o jornal que conversa</p>
+          <p className="edition__tagline">the newspaper that talks</p>
           <p className="edition__dek">
             Social newspaper for Brazilian football — feed, transfers, Meu Time,
             ratings and journalism in one full-stack product.

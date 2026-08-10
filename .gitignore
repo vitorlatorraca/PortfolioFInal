@@ -25,3 +25,5 @@ yarn-error.log*
 
 # Internal references (scratchpad for design references)
 src/claude-images/
+
+.vercel

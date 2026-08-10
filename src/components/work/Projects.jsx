@@ -12,7 +12,7 @@ const PROJECTS = [
     flagship: true,
     category: 'Full-stack product',
     description:
-      'O jornal que conversa — social feed, Vai e Vem, Meu Time, ratings and journalism for Brazilian football.',
+      'The newspaper that talks — social feed, Vai e Vem, Meu Time, ratings and journalism for Brazilian football.',
     technologies: ['React', 'TypeScript', 'Node.js', 'MongoDB'],
     githubUrl: 'https://github.com/vitorlatorraca/futwitter',
     image: TribunaImage,
