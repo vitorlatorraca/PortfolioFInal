@@ -7,6 +7,21 @@ import shotClassificacao from '../../assets/tribuna-classificacao.png';
 import shotNoticias from '../../assets/tribuna-noticias.png';
 import './tribunaSpotlight.css';
 
+const HIGHLIGHTS = [
+  {
+    title: 'Feed social',
+    text: 'Arquibancada digital com posts, reações e conversa em tempo real.',
+  },
+  {
+    title: 'Vai e Vem',
+    text: 'Mercado da bola — rumores, votos e opinião da torcida.',
+  },
+  {
+    title: 'Meu Time',
+    text: 'Hub do clube com elenco, avaliações e cobertura editorial.',
+  },
+];
+
 const GALLERY = [
   { src: shotFeed, label: 'Feed' },
   { src: shotVaiEVem, label: 'Vai e Vem' },
@@ -23,7 +38,10 @@ const TribunaSpotlight = () => {
     <section className="edition section" id="tribuna">
       <div className="edition__container container">
         <header className="edition__intro">
-          <span className="section__number">Case study</span>
+          <div className="edition__intro-top">
+            <span className="section__number">Case study</span>
+            <span className="edition__year">2025–26</span>
+          </div>
           <h2 className="edition__name">Tribuna Brasileira</h2>
           <p className="edition__tagline">o jornal que conversa</p>
           <p className="edition__dek">
@@ -42,13 +60,22 @@ const TribunaSpotlight = () => {
               rel="noopener noreferrer"
               className="button"
             >
-              GitHub
+              GitHub <span aria-hidden="true">↗</span>
             </a>
             <a href="#portfolio" className="edition__back-link">
               ← All work
             </a>
           </div>
         </header>
+
+        <div className="edition__highlights">
+          {HIGHLIGHTS.map((item) => (
+            <article key={item.title} className="edition__highlight">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
 
         <div className="edition__gallery">
           <div className="edition__gallery-main media-frame media-frame--mat">

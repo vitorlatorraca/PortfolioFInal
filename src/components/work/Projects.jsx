@@ -10,11 +10,11 @@ const PROJECTS = [
     year: '2025',
     title: 'Tribuna Brasileira',
     flagship: true,
+    category: 'Full-stack product',
     description:
-      'O jornal que conversa — social feed, Vai e Vem transfers, Meu Time, ratings and journalism for Brazilian football. Largest full-stack build.',
-    technologies: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Real-time'],
+      'O jornal que conversa — social feed, Vai e Vem, Meu Time, ratings and journalism for Brazilian football.',
+    technologies: ['React', 'TypeScript', 'Node.js', 'MongoDB'],
     githubUrl: 'https://github.com/vitorlatorraca/futwitter',
-    demoUrl: null,
     image: TribunaImage,
     caseStudy: '#tribuna',
   },
@@ -23,9 +23,10 @@ const PROJECTS = [
     year: '2025',
     title: 'Kinton Manager',
     flagship: false,
+    category: 'Loyalty platform',
     description:
-      'Loyalty platform for Kinton Ramen — customer tracking, rewards and analytics. Live in production.',
-    technologies: ['React', 'Node.js', 'Prisma', 'MongoDB', 'TypeScript'],
+      'Customer tracking, rewards and analytics for Kinton Ramen — live in production.',
+    technologies: ['React', 'Node.js', 'Prisma', 'MongoDB'],
     githubUrl: 'https://github.com/vitorlatorraca/KintonManager',
     demoUrl: 'https://kinton-manager.vercel.app/',
     image: KintonImage,
@@ -48,48 +49,57 @@ const Projects = () => {
     <section className="projects section" id="portfolio">
       <div className="projects__container container">
         <header className="projects__header">
-          <span className="section__number">Work</span>
-          <h2 className="section__title">Projects</h2>
+          <span className="section__number">Projects</span>
+          <div className="projects__header-row">
+            <h2 className="section__title">Selected work</h2>
+            <a href="#tribuna" className="projects__see-all">
+              Tribuna case study →
+            </a>
+          </div>
           <p className="projects__lede">
-            Selected builds — flagship product first, then shipping work.
+            Product-first builds — flagship first, then shipping work.
           </p>
         </header>
 
-        <ol className="projects__list">
-          {PROJECTS.map((project, idx) => (
-            <li
+        <div className="projects__grid">
+          {PROJECTS.map((project) => (
+            <article
               key={project.id}
-              className={`project-row ${project.flagship ? 'project-row--flagship' : ''}`}
+              className={`project-card ${project.flagship ? 'project-card--featured' : ''}`}
             >
-              <div className="project-row__index">
-                {String(idx + 1).padStart(2, '0')}
-              </div>
+              <a
+                href={project.caseStudy || project.demoUrl || project.githubUrl}
+                target={project.caseStudy ? undefined : '_blank'}
+                rel={project.caseStudy ? undefined : 'noopener noreferrer'}
+                className="project-card__media media-frame media-frame--mat"
+                aria-label={`Open ${project.title}`}
+              >
+                <img src={project.image} alt={project.title} />
+                {project.flagship && (
+                  <span className="project-card__badge">Featured</span>
+                )}
+              </a>
 
-              <div className="project-row__main">
-                <div className="project-row__head">
-                  <h3 className="project-row__title">{project.title}</h3>
-                  {project.flagship && (
-                    <span className="project-row__badge">Flagship</span>
-                  )}
-                  <span className="project-row__year">{project.year}</span>
+              <div className="project-card__body">
+                <div className="project-card__top">
+                  <h3 className="project-card__title">{project.title}</h3>
+                  <span className="project-card__year">{project.year}</span>
                 </div>
-                <p className="project-row__desc">{project.description}</p>
-                <ul className="project-row__tech">
-                  {project.technologies.map((t) => (
-                    <li key={t} className="project-row__tech-item">{t}</li>
+                <p className="project-card__category">{project.category}</p>
+                <p className="project-card__desc">{project.description}</p>
+                <ul className="project-card__tech">
+                  {project.technologies.map((tech) => (
+                    <li key={tech}>{tech}</li>
                   ))}
                 </ul>
-                <div className="project-row__links">
+                <div className="project-card__links">
                   {project.caseStudy && (
-                    <a href={project.caseStudy} className="project-row__link">
-                      case study →
-                    </a>
+                    <a href={project.caseStudy}>case study →</a>
                   )}
                   <a
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="project-row__link"
                   >
                     github ↗
                   </a>
@@ -98,7 +108,6 @@ const Projects = () => {
                       href={project.demoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="project-row__link"
                     >
                       live demo ↗
                     </a>
@@ -110,30 +119,15 @@ const Projects = () => {
                         setSelectedProjectVideos(project.videos);
                         setIsVideoModalOpen(true);
                       }}
-                      className="project-row__link project-row__link--btn"
                     >
                       watch demo
                     </button>
                   )}
                 </div>
               </div>
-
-              <a
-                href={project.caseStudy || project.demoUrl || project.githubUrl}
-                target={project.caseStudy ? undefined : '_blank'}
-                rel={project.caseStudy ? undefined : 'noopener noreferrer'}
-                className="project-row__preview media-frame media-frame--mat"
-                aria-label={`Preview ${project.title}`}
-              >
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="project-row__image"
-                />
-              </a>
-            </li>
+            </article>
           ))}
-        </ol>
+        </div>
       </div>
 
       <VideoModal

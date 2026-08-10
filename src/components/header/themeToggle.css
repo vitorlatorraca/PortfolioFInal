@@ -1,19 +1,30 @@
 .theme-toggle {
     background: transparent;
-    border: 1px solid var(--rule-soft);
+    border: 1.5px solid var(--rule-soft);
+    border-radius: 2px;
     color: var(--ink);
     font-size: 1rem;
     cursor: pointer;
-    width: 2.25rem;
-    height: 2.25rem;
+    width: 2.4rem;
+    height: 2.4rem;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    flex-shrink: 0;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
 
 .theme-toggle:hover {
     background: var(--ink);
     border-color: var(--ink);
     color: var(--paper);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.theme-toggle:active {
+    transform: scale(0.96);
 }
