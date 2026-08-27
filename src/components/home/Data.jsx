@@ -22,7 +22,7 @@ const Data = () => {
 
         <p className="landing__lede">
           I ship products end-to-end — from{' '}
-          <a href="#tribuna">Tribuna Brasileira</a> to production tools like Kinton Manager.
+          <a href="#tribuna">Tribuna Brasileira</a> to production tools like Kinton Loyalty.
         </p>
 
         <a href="#about" className="landing__about-btn">

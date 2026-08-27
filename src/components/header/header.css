@@ -130,7 +130,9 @@
 
     .nav__menu {
         position: fixed;
-        bottom: -100%;
+        /* Use viewport units — % bottom is relative to .header (backdrop-filter
+           creates a containing block), so -100% only hid ~header-height. */
+        bottom: 0.65rem;
         left: 0.75rem;
         right: 0.75rem;
         width: auto;
@@ -139,12 +141,19 @@
         border-radius: 1.25rem;
         padding: 1.5rem 1rem calc(1rem + var(--header-height));
         border: 1px solid var(--rule-soft);
-        transition: bottom 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        transform: translateY(calc(100% + 1.5rem));
+        visibility: hidden;
+        pointer-events: none;
+        transition:
+            transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+            visibility 0.3s;
         box-shadow: 0 -16px 40px rgba(20, 24, 32, 0.1);
     }
 
     .show-menu {
-        bottom: 0.65rem;
+        transform: translateY(0);
+        visibility: visible;
+        pointer-events: auto;
     }
 
     .nav__list {
@@ -202,5 +211,9 @@
 @media (prefers-reduced-motion: reduce) {
     .nav__menu {
         transition: none;
+    }
+
+    .nav__menu:not(.show-menu) {
+        transform: translateY(calc(100% + 1.5rem));
     }
 }

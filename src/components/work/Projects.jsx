@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import KintonImage from '../../assets/kinton-manager.png';
+import KintonImage from '../../assets/kinton-loyalty.png';
 import TribunaImage from '../../assets/tribuna-feed.png';
 import VideoModal from './VideoModal';
 import './projects.css';
@@ -21,21 +21,21 @@ const PROJECTS = [
   {
     id: 'kinton',
     year: '2025',
-    title: 'Kinton Manager',
+    title: 'Kinton Loyalty',
     flagship: false,
     category: 'Loyalty platform',
     description:
-      'Customer tracking, rewards and analytics for Kinton Ramen — live in production.',
+      'Customer loyalty card for Kinton Ramen — visits, rewards and QR check-in, live in production.',
     technologies: ['React', 'Node.js', 'Prisma', 'MongoDB'],
     githubUrl: 'https://github.com/vitorlatorraca/KintonManager',
-    demoUrl: 'https://kinton-manager.vercel.app/',
+    demoUrl: 'https://kinton-loyalty.vercel.app/',
     image: KintonImage,
     videos: [
       {
-        title: 'Kinton Manager - Demo',
+        title: 'Kinton Loyalty - Demo',
         url: '/videos/kinton-manager-demo.mp4',
         type: 'local',
-        description: 'Complete demonstration of the Kinton Manager loyalty system.',
+        description: 'Complete demonstration of the Kinton Ramen loyalty card.',
       },
     ],
   },

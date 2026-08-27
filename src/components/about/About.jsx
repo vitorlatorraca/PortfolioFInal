@@ -11,9 +11,9 @@ const EXPERIENCE = [
   },
   {
     role: 'Full-Stack Developer',
-    place: 'Kinton Manager',
+    place: 'Kinton Loyalty',
     period: '2025',
-    detail: 'Loyalty platform shipped to production for Kinton Ramen.',
+    detail: 'Loyalty card shipped to production for Kinton Ramen.',
   },
 ];
 

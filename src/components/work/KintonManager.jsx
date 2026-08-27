@@ -1,18 +1,18 @@
 import React, { useState } from 'react';
-import KintonImage from '../../assets/kinton-manager.png';
+import KintonImage from '../../assets/kinton-loyalty.png';
 import VideoModal from './VideoModal';
 import './kintonManager.css';
 
 const KintonManager = () => {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
 
-  // Kinton Manager Videos
+  // Kinton Loyalty Videos
   const kintonVideos = [
     {
-      title: 'Kinton Manager - Demo',
+      title: 'Kinton Loyalty - Demo',
       url: '/videos/kinton-manager-demo.mp4',
       type: 'local',
-      description: 'Complete demonstration of the Kinton Manager loyalty system.'
+      description: 'Complete demonstration of the Kinton Ramen loyalty card.'
     }
   ];
 
@@ -21,10 +21,10 @@ const KintonManager = () => {
       <div className="kinton__container container">
         <div className="kinton__header">
           <span className="kinton__badge">Featured Project</span>
-          <h2 className="section__title">Kinton Manager</h2>
+          <h2 className="section__title">Kinton Loyalty</h2>
           <p className="kinton__subtitle">
-            A full-stack loyalty application developed for Kinton Ramen, 
-            revolutionizing customer engagement through innovative technology.
+            Customer loyalty card for Kinton Ramen — visits, rewards and QR check-in,
+            live in production.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ const KintonManager = () => {
             <div className="kinton__image-container">
               <img 
                 src={KintonImage} 
-                alt="Kinton Manager Application" 
+                alt="Kinton Loyalty — customer card"
                 className="kinton__image"
               />
               <div className="kinton__image-overlay"></div>
@@ -44,14 +44,13 @@ const KintonManager = () => {
             <div className="kinton__description">
               <h3 className="kinton__details-title">About the Project</h3>
               <p className="kinton__text">
-                Kinton Manager is a comprehensive loyalty program management system 
-                built with modern web technologies. This application allows Kinton Ramen 
-                to track customer visits, manage rewards, and enhance customer retention 
-                through an intuitive and user-friendly interface.
+                Kinton Loyalty is the customer-facing loyalty card for Kinton Ramen.
+                Guests track visits, unlock free appetizers and ramen, and check in
+                with a QR code — all in a mobile-first experience.
               </p>
               <p className="kinton__text">
-                The system features real-time data synchronization, secure authentication, 
-                and a responsive design that works seamlessly across all devices.
+                Built with real-time sync, secure auth, and a responsive UI that
+                works across devices.
               </p>
             </div>
 
@@ -78,7 +77,7 @@ const KintonManager = () => {
                 View on GitHub
               </a>
               <a 
-                href="https://kinton-manager.vercel.app/" 
+                href="https://kinton-loyalty.vercel.app/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="button button--flex kinton__button kinton__button--secondary"

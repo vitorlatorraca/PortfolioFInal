@@ -1,5 +1,5 @@
 import React from 'react';
-import Work1 from "../../assets/kinton-manager.png";
+import Work1 from "../../assets/kinton-loyalty.png";
 import Work3 from "../../assets/image3.png";
 import vitorflix from "../../assets/vitorflix.png";
 
@@ -7,10 +7,10 @@ export const projectsData = [
     {
         id: 1,
         image: Work1,
-        title: 'Kinton Manager',
+        title: 'Kinton Loyalty',
         category: 'web',
-        demoUrl: 'https://kinton-manager.vercel.app/',
-        bio: 'A full-stack loyalty app developed for Kinton Ramen, built with React, Node.js, Prisma, and MongoDB.',
+        demoUrl: 'https://kinton-loyalty.vercel.app/',
+        bio: 'Customer loyalty card for Kinton Ramen — visits, rewards and QR check-in. Built with React, Node.js, Prisma, and MongoDB.',
     },
     {
         id: 2,
