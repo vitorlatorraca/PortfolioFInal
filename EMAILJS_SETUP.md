@@ -70,3 +70,18 @@ REACT_APP_EMAILJS_PUBLIC_KEY=your_public_key_here
 ## Note
 
 The `.env` file is in `.gitignore` so credentials are not exposed on GitHub. Also set these environment variables on your deploy platform (Vercel, Netlify, etc.) when deploying.
+
+## Production (Vercel)
+
+The contact form reads three variables at build time. Set them in the
+Vercel project (Settings > Environment Variables, Production and Preview),
+then redeploy:
+
+- `REACT_APP_EMAILJS_SERVICE_ID`
+- `REACT_APP_EMAILJS_TEMPLATE_ID`
+- `REACT_APP_EMAILJS_PUBLIC_KEY`
+
+These values end up in the public JavaScript, which is expected for EmailJS.
+To stop other sites from using them, in the EmailJS dashboard go to
+Account > Security, allow only your site's domains, and turn on the
+per-sender rate limit or reCAPTCHA.
