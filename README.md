@@ -1,10 +1,10 @@
 # 💼 Vitor Latorraca - Portfolio
 
-Modern and responsive portfolio website showcasing my work as a Full Stack Developer.
+Modern and responsive portfolio website showcasing my work as an IT Business Systems Analyst at Polytarp Products in Toronto — Power BI dashboards and workspaces, Epicor Kinetic (BAQs, Application Studio), Microsoft 365 / Power Platform (Power Apps, Power Automate, SharePoint), and React / Node.js / TypeScript products (Tribuna, Tribune, Kinton Loyalty and Kinton Manager).
 
 ## 🚀 Live Demo
 
-[View Portfolio](https://portfolio-final-beryl.vercel.app)
+[View Portfolio](https://vitorlatorraca.vercel.app)
 
 ## ✨ Features
 
@@ -12,7 +12,7 @@ Modern and responsive portfolio website showcasing my work as a Full Stack Devel
 - 🌙 Dark mode support
 - 📱 Fully responsive layout
 - ⚡ Smooth animations and transitions
-- 🎯 Featured project showcase (Kinton Manager)
+- 🎯 Featured projects: Tribuna, Tribune, Kinton Loyalty and Kinton Manager
 - 📧 Contact form with email integration
 - ♿ Accessible and SEO optimized
 
@@ -68,7 +68,7 @@ src/
 ## 🎨 Key Sections
 
 - **Home**: Introduction with badge, gradient title, and CTA buttons
-- **Portfolio**: Featured project showcase (Kinton Manager)
+- **Portfolio**: Tribuna, Tribune, Kinton Loyalty and Kinton Manager
 - **Contact**: Contact form and social media links
 
 ## 🌐 Deployment
@@ -83,7 +83,7 @@ This project is private and personal.
 
 **Vitor Latorraca**
 
-- Portfolio: [Live Site](https://portfolio-final-beryl.vercel.app)
+- Portfolio: [Live Site](https://vitorlatorraca.vercel.app)
 - LinkedIn: [vitor-latorraca-47430620a](https://www.linkedin.com/in/vitor-latorraca-47430620a)
 - GitHub: [@vitorlatorraca](https://github.com/vitorlatorraca)
 - Instagram: [@vitorlatorraca](https://www.instagram.com/vitorlatorraca)

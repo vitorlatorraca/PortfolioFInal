@@ -4,6 +4,13 @@ import "./about.css";
 
 const EXPERIENCE = [
   {
+    role: 'IT Business Systems Analyst',
+    place: 'Polytarp Products — Toronto',
+    period: 'Sep 2026 — Present',
+    detail:
+      'Power BI dashboards and workspace administration, Epicor Kinetic (BAQs, Application Studio), and Microsoft 365 / Power Platform (Power Apps, Power Automate, SharePoint).',
+  },
+  {
     role: 'Full-Stack Developer',
     place: 'Tribuna Brasileira',
     period: '2025 — Present',
@@ -18,13 +25,17 @@ const EXPERIENCE = [
 ];
 
 const SKILLS = [
+  'Power BI',
+  'Epicor Kinetic',
+  'BAQs',
+  'Application Studio',
+  'Microsoft 365',
+  'Power Apps',
+  'Power Automate',
+  'SharePoint',
   'React',
   'TypeScript',
   'Node.js',
-  'Express',
-  'MongoDB',
-  'Prisma',
-  'JavaScript',
   'Git',
 ];
 
@@ -38,8 +49,10 @@ const About = () => {
         </header>
 
         <p className="about__lead">
-          Full-stack developer in Toronto. I design and build products end-to-end
-          with React, Node.js and TypeScript — from architecture to shipping.
+          IT Business Systems Analyst at Polytarp Products in Toronto since
+          September 2026. I turn business data and processes into Power BI
+          dashboards, Epicor Kinetic and Power Platform solutions — and build
+          web products with React, Node.js and TypeScript.
         </p>
 
         <div className="about__panel">
@@ -69,7 +82,7 @@ const About = () => {
           <div className="about__block">
             <div className="about__block-head">
               <h3>Skills</h3>
-              <a href="#contact">Hire me →</a>
+              <a href="#contact">Get in touch →</a>
             </div>
             <ul className="about__skills-list">
               {SKILLS.map((skill) => (
