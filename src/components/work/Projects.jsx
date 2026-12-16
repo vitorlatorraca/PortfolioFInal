@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import KintonImage from '../../assets/kinton-loyalty.png';
+import KintonManagerImage from '../../assets/kinton-manager.png';
 import TribunaImage from '../../assets/tribuna-feed.png';
 import VideoModal from './VideoModal';
 import './projects.css';
@@ -39,6 +40,29 @@ const PROJECTS = [
       },
     ],
   },
+  {
+    id: 'tribune',
+    year: '2026',
+    title: 'Tribune',
+    flagship: false,
+    category: 'Full-stack product',
+    description:
+      'The English-football counterpart to Tribuna — a social newspaper experience for English football fans.',
+    technologies: ['TypeScript'],
+    githubUrl: 'https://github.com/vitorlatorraca/tribune',
+  },
+  {
+    id: 'kinton-manager',
+    year: '2025',
+    title: 'Kinton Manager',
+    flagship: false,
+    category: 'Operations tool',
+    description:
+      'Management app for Kinton Ramen operations, built with TypeScript.',
+    technologies: ['TypeScript'],
+    githubUrl: 'https://github.com/vitorlatorraca/KintonManager',
+    image: KintonManagerImage,
+  },
 ];
 
 const Projects = () => {
@@ -57,7 +81,7 @@ const Projects = () => {
             </a>
           </div>
           <p className="projects__lede">
-            Product-first builds — flagship first, then shipping work.
+            Business systems by day, products end-to-end — flagship first, then shipping work.
           </p>
         </header>
 
@@ -74,7 +98,13 @@ const Projects = () => {
                 className="project-card__media media-frame media-frame--mat"
                 aria-label={`Open ${project.title}`}
               >
-                <img src={project.image} alt={project.title} />
+                {project.image ? (
+                  <img src={project.image} alt={project.title} />
+                ) : (
+                  <span className="project-card__placeholder" aria-hidden="true">
+                    {project.title}
+                  </span>
+                )}
                 {project.flagship && (
                   <span className="project-card__badge">Featured</span>
                 )}

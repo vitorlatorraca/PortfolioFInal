@@ -59,13 +59,13 @@ const Contact = () => {
       <div className="contact__container container">
         <header className="contact__header">
           <span className="section__number">Contact</span>
-          <h2 className="section__title">Hire me</h2>
+          <h2 className="section__title">Get in touch</h2>
         </header>
 
         <div className="contact__body">
           <div className="contact__info-section">
             <p className="contact__info-lead">
-              Open to full-time roles, freelance and product work. Reply within 48h.
+              Open to conversations about business systems, BI and product work.
             </p>
 
             <div className="contact__info-block">
@@ -135,7 +135,7 @@ const Contact = () => {
           </div>
 
           <div className="contact__form-section">
-            <p className="contact__hire-note">Available for work</p>
+            <p className="contact__hire-note">Toronto, Canada</p>
             <form className="contact__form" onSubmit={handleSubmit}>
               <div className="contact__form-group">
                 <label htmlFor="name" className="contact__form-label">

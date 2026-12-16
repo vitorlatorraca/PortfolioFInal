@@ -12,17 +12,18 @@ const Data = () => {
       </div>
 
       <div className="landing__center">
-        <p className="landing__eyebrow">Toronto · Available for work</p>
+        <p className="landing__eyebrow">Toronto, Canada · Polytarp Products</p>
 
         <h1 className="landing__title">
           I&apos;m{' '}
           <span className="landing__name">Vitor Latorraca</span>
-          {' '}— full-stack developer.
+          {' '}— IT Business Systems Analyst.
         </h1>
 
         <p className="landing__lede">
-          I ship products end-to-end — from{' '}
-          <a href="#tribuna">Tribuna Brasileira</a> to production tools like Kinton Loyalty.
+          I build Power BI dashboards and business systems at Polytarp
+          Products — and ship products like{' '}
+          <a href="#tribuna">Tribuna Brasileira</a> and Kinton Loyalty.
         </p>
 
         <a href="#about" className="landing__about-btn">
