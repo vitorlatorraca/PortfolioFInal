@@ -12,5 +12,6 @@ test("renders name, role and live projects", () => {
   expect(screen.getByText("Tribuna")).toBeInTheDocument();
   expect(screen.getByText("Tribune")).toBeInTheDocument();
   expect(screen.getByText("Kinton Loyalty")).toBeInTheDocument();
-  expect(screen.getByText("Kinton Manager")).toBeInTheDocument();
+  expect(screen.queryByText("Kinton Manager")).not.toBeInTheDocument();
+  expect(screen.getAllByText(/software developer/i).length).toBeGreaterThan(0);
 });
