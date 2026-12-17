@@ -9,10 +9,10 @@ React / TypeScript / Node.js products.
 
 ## Sections
 
-- **Hero** — name, role, portrait, CV download, stack marquee
+- **Hero** — name, role, statement, proof strip, CV download — no portrait photo
 - **Selected work** — Tribuna (atribuna.vercel.app), Tribune
   (tribune-umber.vercel.app), Kinton Loyalty (kinton-loyalty.vercel.app) and
-  Kinton Manager (kinton-manager.vercel.app), each linked live
+  Kinton Manager (kinton-manager.vercel.app), each with a real production screenshot and linked live
 - **Systems** — Power BI, Epicor Kinetic and Microsoft 365 at Polytarp
   Products, without confidential data or invented metrics
 - **About** — experience timeline and CV
@@ -33,3 +33,5 @@ npm run build
 ```
 
 Pushing to `main` deploys to production on Vercel automatically.
+
+Canonical portfolio — the only one. The old PortfolioVitor repo is superseded by this one.
