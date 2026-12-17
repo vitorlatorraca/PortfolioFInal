@@ -9,6 +9,7 @@ import {
   kintonLoyaltyMobileShot,
 } from "./screenshots";
 import cv from "./assets/Vitor-Latorraca.pdf";
+import { corinthiansCrest, luffyImage } from "./brand";
 
 const EMAIL = "vitorlatorraca5@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/vitor-latorraca";
@@ -182,6 +183,7 @@ export default function App() {
 
       <header className="nav">
         <a className="nav__brand" href="#top" aria-label="Vitor Latorraca — home">
+          <img className="nav__crest" src={corinthiansCrest} alt="" width="30" height="30" />
           VL<span className="nav__dot">.</span>
         </a>
         <nav className="nav__links" aria-label="Sections">
@@ -228,7 +230,7 @@ export default function App() {
             <p><span>Focus</span>Software development · BI · ERP</p>
             <p><span>Building</span>Tribuna · Tribune · Kinton Loyalty</p>
             <p><span>Stack</span>React · TypeScript · Node.js</p>
-            <p><span>Languages</span>PT · EN · ES · FR learning</p>
+            <p className="hero__luffy"><img src={luffyImage} alt="Monkey D. Luffy, from One Piece" width="72" height="72" loading="lazy" /><span>One Piece, always.</span></p>
           </aside>
         </section>
 
@@ -383,7 +385,7 @@ export default function App() {
               </p>
               <p>
                 Today I split my time between business systems at Polytarp
-                Products and building products of my own. I work in English and Portuguese, speak intermediate Spanish, and I'm learning French.
+                Products and building products of my own.
               </p>
               <a className="btn" href={cv} download>
                 Download CV <span aria-hidden="true">↓</span>

@@ -775,3 +775,16 @@ a:hover .arrow {
 .project:nth-child(even){grid-template-columns:1fr 1.38fr}
 @media(max-width:900px){.project,.project:nth-child(even){grid-template-columns:1fr}}
 @media(max-width:640px){.project__media{padding-bottom:4.6rem}}
+
+/* Hero framed, simpler */
+.nav__brand{display:inline-flex;align-items:center;gap:.55rem}
+.nav__crest{width:30px;height:30px;object-fit:contain}
+.hero{margin-top:clamp(5.5rem,10vh,7rem);padding:clamp(2rem,5vw,3.5rem);border:1px solid var(--rule);border-radius:20px;background:color-mix(in srgb,var(--paper) 70%,white);align-items:center}
+.hero__title{font-size:clamp(2.6rem,6vw,5rem)}
+.hero__statement{font-size:clamp(2.2rem,5vw,4.2rem)}
+.hero__index p{padding:.75rem 0}
+.hero__luffy{display:flex!important;align-items:center;gap:.9rem;border-bottom:none!important}
+.hero__luffy img{width:64px;height:64px;object-fit:cover;border-radius:50%;border:1px solid var(--rule)}
+.hero__luffy span{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute)}
+.proof{margin-top:1rem}
+@media(max-width:820px){.hero{margin-inline:1rem;padding:1.5rem}.hero__index{margin-top:1rem}}
