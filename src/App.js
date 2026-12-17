@@ -1,7 +1,5 @@
 import React, { useEffect, useState } from "react";
 import "./App.css";
-import tribunaVaiEVem from "./assets/tribuna-vai-e-vem.png";
-import tribunaMeuTime from "./assets/tribuna-meu-time.png";
 import {
   tribunaShot,
   tribunaMobileShot,
@@ -28,8 +26,11 @@ const PROJECTS = [
     live: "https://atribuna.vercel.app",
     code: "https://github.com/vitorlatorraca/futtwitter",
     image: tribunaShot,
-    imageAlt: "Tribuna social feed",
-    extraImages: [tribunaVaiEVem, tribunaMeuTime, tribunaMobileShot],
+    imageAlt: "Tribuna — desktop, live in production",
+    mobile: tribunaMobileShot,
+    mobileAlt: "Tribuna — mobile",
+    host: "atribuna.vercel.app",
+    stage: "#0b3520",
   },
   {
     index: "02",
@@ -42,8 +43,11 @@ const PROJECTS = [
     live: "https://tribune-umber.vercel.app",
     code: "https://github.com/vitorlatorraca/tribune",
     image: tribuneShot,
-    imageAlt: "Tribune production landing page",
-    extraImages: [tribuneMobileShot],
+    imageAlt: "Tribune — desktop, live in production",
+    mobile: tribuneMobileShot,
+    mobileAlt: "Tribune — mobile",
+    host: "tribune-umber.vercel.app",
+    stage: "#14263e",
   },
   {
     index: "03",
@@ -55,8 +59,11 @@ const PROJECTS = [
     stack: ["React", "Node.js", "QR check-in"],
     live: "https://kinton-loyalty.vercel.app",
     image: kintonLoyaltyShot,
-    imageAlt: "Kinton Loyalty app",
-    extraImages: [kintonLoyaltyMobileShot],
+    imageAlt: "Kinton Loyalty — desktop, live in production",
+    mobile: kintonLoyaltyMobileShot,
+    mobileAlt: "Kinton Loyalty — mobile",
+    host: "kinton-loyalty.vercel.app",
+    stage: "#2b2013",
   },
 ];
 
@@ -256,14 +263,39 @@ export default function App() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${project.title} — open live site`}
+                  style={{ "--stage": project.stage }}
                 >
-                  {project.image ? (
-                    <img src={project.image} alt={project.imageAlt} loading="lazy" />
-                  ) : (
-                    <span className="project__wordmark" aria-hidden="true">
-                      {project.wordmark}
+                  <span className="stage__label">
+                    <span className="stage__dot" aria-hidden="true" />
+                    Live in production
+                  </span>
+                  <span className="browser">
+                    <span className="browser__bar" aria-hidden="true">
+                      <span className="browser__dots">
+                        <i />
+                        <i />
+                        <i />
+                      </span>
+                      <span className="browser__url">{project.host}</span>
                     </span>
-                  )}
+                    <img
+                      src={project.image}
+                      alt={project.imageAlt}
+                      width="1440"
+                      height="1000"
+                      loading="lazy"
+                    />
+                  </span>
+                  <span className="phone" aria-hidden="true">
+                    <span className="phone__island" />
+                    <img
+                      src={project.mobile}
+                      alt=""
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                    />
+                  </span>
                   <span className="project__visit">
                     Visit live <Arrow />
                   </span>
@@ -276,13 +308,6 @@ export default function App() {
                   <h3 className="project__title">{project.title}</h3>
                   <p className="project__kind">{project.kind}</p>
                   <p className="project__desc">{project.description}</p>
-                  {project.extraImages && (
-                    <div className="project__thumbs" aria-hidden="true">
-                      {project.extraImages.map((src) => (
-                        <img key={src} src={src} alt="" loading="lazy" />
-                      ))}
-                    </div>
-                  )}
                   <ul className="tags">
                     {project.stack.map((tech) => (
                       <li key={tech}>{tech}</li>
