@@ -674,3 +674,11 @@ a:hover .arrow {
 
 .section{scroll-margin-top:5rem}
 .hero__statement{font-size:clamp(2.8rem,7.5vw,6.2rem)}
+
+.hero__index{border-top:2px solid var(--ink)}
+.hero__index p{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--rule);font-weight:600}
+.hero__index span{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);padding-top:.25rem}
+
+/* FINAL: no portrait, real screenshots */
+.hero__portrait{display:none!important}
+.project__media img{object-position:top center}

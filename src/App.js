@@ -1,11 +1,9 @@
 import React, { useEffect, useState } from "react";
 import "./App.css";
-import profile from "./assets/profile.jpg";
 import tribunaFeed from "./assets/tribuna-feed.png";
 import tribunaVaiEVem from "./assets/tribuna-vai-e-vem.png";
 import tribunaMeuTime from "./assets/tribuna-meu-time.png";
-import kintonLoyalty from "./assets/kinton-loyalty.png";
-import kintonManager from "./assets/kinton-manager.png";
+import { tribunaShot, tribuneShot, kintonLoyaltyShot, kintonManagerShot } from "./screenshots";
 import cv from "./assets/Vitor-Latorraca.pdf";
 
 const EMAIL = "vitorlatorraca5@gmail.com";
@@ -23,7 +21,7 @@ const PROJECTS = [
     stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "PWA"],
     live: "https://atribuna.vercel.app",
     code: "https://github.com/vitorlatorraca/futtwitter",
-    image: tribunaFeed,
+    image: tribunaShot,
     imageAlt: "Tribuna social feed",
     extraImages: [tribunaVaiEVem, tribunaMeuTime],
   },
@@ -37,7 +35,8 @@ const PROJECTS = [
     stack: ["TypeScript", "React", "Node.js"],
     live: "https://tribune-umber.vercel.app",
     code: "https://github.com/vitorlatorraca/tribune",
-    wordmark: "TRIBUNE",
+    image: tribuneShot,
+    imageAlt: "Tribune production landing page",
   },
   {
     index: "03",
@@ -48,7 +47,7 @@ const PROJECTS = [
       "A digital loyalty card for Kinton Ramen customers: visits, rewards and QR check-in, live in production.",
     stack: ["React", "Node.js", "QR check-in"],
     live: "https://kinton-loyalty.vercel.app",
-    image: kintonLoyalty,
+    image: kintonLoyaltyShot,
     imageAlt: "Kinton Loyalty app",
   },
   {
@@ -61,7 +60,7 @@ const PROJECTS = [
     stack: ["TypeScript", "React", "Node.js"],
     live: "https://kinton-manager.vercel.app",
     code: "https://github.com/vitorlatorraca/KintonManager",
-    image: kintonManager,
+    image: kintonManagerShot,
     imageAlt: "Kinton Manager app",
   },
 ];
@@ -226,10 +225,12 @@ export default function App() {
               </a>
             </div>
           </div>
-          <figure className="hero__portrait" data-reveal>
-            <img src={profile} alt="Portrait of Vitor Latorraca" />
-            <figcaption>Toronto, Canada</figcaption>
-          </figure>
+          <aside className="hero__index" data-reveal aria-label="Index">
+            <p><span>Currently</span>Polytarp Products, Toronto</p>
+            <p><span>Focus</span>BI · ERP · Power Platform</p>
+            <p><span>Also</span>Tribuna · Tribune · Kinton</p>
+            <p><span>Languages</span>PT · EN · ES · FR learning</p>
+          </aside>
         </section>
 
         <section className="proof" aria-label="Proof points">
