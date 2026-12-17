@@ -682,3 +682,96 @@ a:hover .arrow {
 /* FINAL: no portrait, real screenshots */
 .hero__portrait{display:none!important}
 .project__media img{object-position:top center}
+
+/* ---------- V3: project media — staged browser + phone ---------- */
+.project{grid-template-columns:1.38fr 1fr}
+.project__media{
+  aspect-ratio:auto;
+  overflow:visible;
+  border:none;
+  border-radius:4px;
+  padding:clamp(2.6rem,5vw,3.4rem) clamp(1.4rem,4vw,2.6rem) clamp(2.8rem,5vw,3.6rem);
+  background:
+    radial-gradient(120% 90% at 15% 0%,rgba(255,255,255,.14),transparent 55%),
+    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px),
+    var(--stage,#14161a);
+  background-size:auto,44px 44px,44px 44px,auto;
+  box-shadow:0 24px 50px -24px rgba(20,22,26,.45);
+}
+.stage__label{
+  position:absolute;top:1.05rem;left:clamp(1.4rem,4vw,2.6rem);
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;
+  text-transform:uppercase;color:rgba(255,255,255,.72);
+}
+.stage__dot{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.22)}
+.browser{
+  display:block;width:87%;border-radius:10px;overflow:hidden;background:#fff;
+  box-shadow:0 34px 64px -18px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.18);
+  transition:transform .55s cubic-bezier(.22,1,.36,1);
+}
+.browser__bar{
+  display:flex;align-items:center;gap:1rem;height:36px;padding:0 .9rem;
+  background:#f5f3ee;border-bottom:1px solid rgba(20,22,26,.09);
+}
+.browser__dots{display:inline-flex;gap:6px;flex:none}
+.browser__dots i{width:10px;height:10px;border-radius:50%;background:#d9d4c9}
+.browser__dots i:first-child{background:#e0655a}
+.browser__dots i:nth-child(2){background:#e8b34b}
+.browser__dots i:nth-child(3){background:#5aa469}
+.browser__url{
+  flex:1;max-width:300px;margin:0 auto;text-align:center;
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.04em;color:var(--ink-soft);
+  background:#fff;border:1px solid rgba(20,22,26,.1);border-radius:6px;padding:.22rem .6rem;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.project__media .browser img{
+  width:100%;height:auto;aspect-ratio:1440/1000;object-fit:cover;object-position:top center;
+}
+.project__media:hover .browser img{transform:none}
+.phone{
+  position:absolute;right:clamp(1rem,3.5vw,2.2rem);bottom:clamp(1.2rem,3.5vw,2rem);
+  width:21.5%;aspect-ratio:390/800;padding:5px;border-radius:24px;background:#101114;
+  box-shadow:0 30px 54px -14px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.14);
+  transition:transform .55s cubic-bezier(.22,1,.36,1);
+}
+.phone img{
+  width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:19px;
+}
+.phone__island{
+  position:absolute;top:11px;left:50%;transform:translateX(-50%);z-index:2;
+  width:30%;height:13px;border-radius:999px;background:#101114;
+}
+.project__media:hover .browser{transform:translateY(-5px)}
+.project__media:hover .phone{transform:translateY(-10px)}
+.project:nth-child(even) .browser{margin-left:auto}
+.project:nth-child(even) .phone{right:auto;left:clamp(1rem,3.5vw,2.2rem)}
+.project:nth-child(even) .stage__label{left:auto;right:clamp(1.4rem,4vw,2.6rem)}
+.project__visit{right:auto;left:clamp(1.4rem,4vw,2.6rem);bottom:1.1rem;background:rgba(255,255,255,.94);color:var(--ink)}
+.project:nth-child(even) .project__visit{left:auto;right:clamp(1.4rem,4vw,2.6rem)}
+.project__media:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.project__thumbs{display:none}
+@media(max-width:900px){
+  .project{grid-template-columns:1fr}
+  .project:nth-child(even) .browser{margin-left:0}
+  .project:nth-child(even) .phone{left:auto;right:clamp(1rem,3.5vw,2.2rem)}
+  .project:nth-child(even) .stage__label{right:auto;left:clamp(1.4rem,4vw,2.6rem)}
+  .project:nth-child(even) .project__visit{right:auto;left:clamp(1.4rem,4vw,2.6rem)}
+}
+@media(max-width:640px){
+  .browser{width:84%}
+  .browser__bar{height:30px;padding:0 .65rem;gap:.6rem}
+  .browser__dots i{width:8px;height:8px}
+  .browser__url{font-size:.6rem}
+  .phone{width:24%;border-radius:18px;padding:4px}
+  .phone img{border-radius:14px}
+  .phone__island{top:8px;height:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .browser,.phone{transition:none}
+  .project__media:hover .browser,.project__media:hover .phone{transform:none}
+}
+.project:nth-child(even){grid-template-columns:1fr 1.38fr}
+@media(max-width:900px){.project,.project:nth-child(even){grid-template-columns:1fr}}
+@media(max-width:640px){.project__media{padding-bottom:4.6rem}}
