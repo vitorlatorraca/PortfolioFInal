@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
 import "./App.css";
-import tribunaFeed from "./assets/tribuna-feed.png";
 import tribunaVaiEVem from "./assets/tribuna-vai-e-vem.png";
 import tribunaMeuTime from "./assets/tribuna-meu-time.png";
 import { tribunaShot, tribuneShot, kintonLoyaltyShot, kintonManagerShot } from "./screenshots";
@@ -112,18 +111,6 @@ const EXPERIENCE = [
   },
 ];
 
-const STACK = [
-  "Power BI",
-  "Epicor Kinetic",
-  "Power Apps",
-  "Power Automate",
-  "SharePoint",
-  "React",
-  "TypeScript",
-  "Node.js",
-  "SQL",
-  "Git",
-];
 
 function useTorontoTime() {
   const [time, setTime] = useState("");
