@@ -656,3 +656,21 @@ a:hover .arrow {
     transition: none;
   }
 }
+
+/* ---------- V2: Swiss editorial ---------- */
+:root{--paper:#fafaf8;--paper-2:#f0efe9;--accent:#14532d;--accent-bright:#86efac}
+.hero__title{font-size:clamp(2.6rem,6.5vw,5.2rem)}
+.hero__statement{display:block;font-size:clamp(3.2rem,9vw,7.5rem);line-height:.95;margin-top:.6rem;color:var(--accent)}
+.proof{max-width:var(--max);margin:0 auto;padding:0 var(--pad) clamp(2.5rem,6vh,4rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.proof__item{border-top:2px solid var(--ink);padding-top:1rem}
+.proof__item strong{display:block;font-family:var(--display);font-size:clamp(1.8rem,3.5vw,2.8rem);letter-spacing:-.03em}
+.proof__item span{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute)}
+.project__media{border-radius:2px}
+.hero__portrait img{border-radius:2px;filter:grayscale(.15) contrast(1.03)}
+.btn{border-radius:2px}
+.tags li{border-radius:2px}
+@media(max-width:900px){.proof{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.hero{padding-top:6.5rem}.proof{gap:1rem}.nav__links a:nth-child(2){display:none}}
+
+.section{scroll-margin-top:5rem}
+.hero__statement{font-size:clamp(2.8rem,7.5vw,6.2rem)}

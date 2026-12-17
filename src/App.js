@@ -9,7 +9,7 @@ import kintonManager from "./assets/kinton-manager.png";
 import cv from "./assets/Vitor-Latorraca.pdf";
 
 const EMAIL = "vitorlatorraca5@gmail.com";
-const LINKEDIN = "https://www.linkedin.com/in/vitor-latorraca-47430620a";
+const LINKEDIN = "https://www.linkedin.com/in/vitor-latorraca";
 const GITHUB = "https://github.com/vitorlatorraca";
 
 const PROJECTS = [
@@ -19,10 +19,10 @@ const PROJECTS = [
     kind: "Brazilian football — social newspaper",
     year: "2025 — now",
     description:
-      "The newspaper that talks: a social feed, transfer market (Vai e Vem), Meu Time, player ratings and journalism, built end to end for Brazilian football fans.",
-    stack: ["React", "TypeScript", "Node.js", "MongoDB"],
+      "The newspaper that talks: social feed, Meu Clube overview, transfer market (Vai e Vem), TransferReality squad building, rumours validated by fans and a public feed-ranking law — installable as an app."
+    stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "PWA"],
     live: "https://atribuna.vercel.app",
-    code: "https://github.com/vitorlatorraca/futwitter",
+    code: "https://github.com/vitorlatorraca/futtwitter",
     image: tribunaFeed,
     imageAlt: "Tribuna social feed",
     extraImages: [tribunaVaiEVem, tribunaMeuTime],
@@ -33,7 +33,7 @@ const PROJECTS = [
     kind: "English football — social newspaper",
     year: "2026 — now",
     description:
-      "Tribuna's sibling product for English football: the same social-newspaper core, rethought in English for a different audience and culture.",
+      "Tribuna's sibling for English football — not a translation, a second product: app-first hub, social feed and a complete transfers page, sharing the core without sharing the culture."
     stack: ["TypeScript", "React", "Node.js"],
     live: "https://tribune-umber.vercel.app",
     code: "https://github.com/vitorlatorraca/tribune",
@@ -46,7 +46,7 @@ const PROJECTS = [
     year: "2025",
     description:
       "A digital loyalty card for Kinton Ramen customers: visits, rewards and QR check-in, live in production.",
-    stack: ["React", "Node.js", "Prisma", "MongoDB"],
+    stack: ["React", "Node.js", "QR check-in"],
     live: "https://kinton-loyalty.vercel.app",
     image: kintonLoyalty,
     imageAlt: "Kinton Loyalty app",
@@ -207,9 +207,8 @@ export default function App() {
               IT Business Systems Analyst — Polytarp Products
             </p>
             <h1 className="hero__title" data-reveal>
-              Vitor
-              <br />
-              Latorraca
+              Vitor Latorraca
+              <span className="hero__statement">Business systems, built like products.</span>
             </h1>
             <p className="hero__lede" data-reveal>
               I turn business data and processes into systems people actually
@@ -233,20 +232,20 @@ export default function App() {
           </figure>
         </section>
 
-        <div className="marquee" aria-hidden="true">
-          <div className="marquee__track">
-            {[0, 1].map((copy) => (
-              <span key={copy} className="marquee__row">
-                {STACK.map((item) => (
-                  <span key={item} className="marquee__item">
-                    {item}
-                    <span className="marquee__sep">·</span>
-                  </span>
-                ))}
-              </span>
-            ))}
-          </div>
-        </div>
+        <section className="proof" aria-label="Proof points">
+          {[
+            ["4", "Power BI workspaces administered"],
+            ["CA + US", "Sales Overview coverage"],
+            ["2", "football products in production"],
+            ["Dean's List", "Georgian College, 2024"],
+          ].map(([big, small]) => (
+            <div className="proof__item" key={small} data-reveal>
+              <strong>{big}</strong>
+              <span>{small}</span>
+            </div>
+          ))}
+        </section>
+
 
         {/* ---------- Work ---------- */}
         <section className="section" id="work">
@@ -358,8 +357,7 @@ export default function App() {
               </p>
               <p>
                 Today I split my time between business systems at Polytarp
-                Products and building products of my own. I work in English
-                and Portuguese, and I'm learning French.
+                Products and building products of my own. I work in English and Portuguese, speak intermediate Spanish, and I'm learning French.
               </p>
               <a className="btn" href={cv} download>
                 Download CV <span aria-hidden="true">↓</span>
