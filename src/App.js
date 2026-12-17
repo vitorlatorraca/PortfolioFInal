@@ -2,7 +2,14 @@ import React, { useEffect, useState } from "react";
 import "./App.css";
 import tribunaVaiEVem from "./assets/tribuna-vai-e-vem.png";
 import tribunaMeuTime from "./assets/tribuna-meu-time.png";
-import { tribunaShot, tribuneShot, kintonLoyaltyShot, kintonManagerShot } from "./screenshots";
+import {
+  tribunaShot,
+  tribunaMobileShot,
+  tribuneShot,
+  tribuneMobileShot,
+  kintonLoyaltyShot,
+  kintonLoyaltyMobileShot,
+} from "./screenshots";
 import cv from "./assets/Vitor-Latorraca.pdf";
 
 const EMAIL = "vitorlatorraca5@gmail.com";
@@ -22,7 +29,7 @@ const PROJECTS = [
     code: "https://github.com/vitorlatorraca/futtwitter",
     image: tribunaShot,
     imageAlt: "Tribuna social feed",
-    extraImages: [tribunaVaiEVem, tribunaMeuTime],
+    extraImages: [tribunaVaiEVem, tribunaMeuTime, tribunaMobileShot],
   },
   {
     index: "02",
@@ -36,6 +43,7 @@ const PROJECTS = [
     code: "https://github.com/vitorlatorraca/tribune",
     image: tribuneShot,
     imageAlt: "Tribune production landing page",
+    extraImages: [tribuneMobileShot],
   },
   {
     index: "03",
@@ -48,19 +56,7 @@ const PROJECTS = [
     live: "https://kinton-loyalty.vercel.app",
     image: kintonLoyaltyShot,
     imageAlt: "Kinton Loyalty app",
-  },
-  {
-    index: "04",
-    title: "Kinton Manager",
-    kind: "Operations tool — Kinton Ramen",
-    year: "2025",
-    description:
-      "The management side of the Kinton platform: day-to-day restaurant operations in one TypeScript app.",
-    stack: ["TypeScript", "React", "Node.js"],
-    live: "https://kinton-manager.vercel.app",
-    code: "https://github.com/vitorlatorraca/KintonManager",
-    image: kintonManagerShot,
-    imageAlt: "Kinton Manager app",
+    extraImages: [kintonLoyaltyMobileShot],
   },
 ];
 
@@ -86,6 +82,13 @@ const SYSTEMS = [
     body: "Power Apps, Power Automate and SharePoint solutions that replace manual routines — forms, approvals and rollovers that used to live in inboxes and spreadsheets.",
     items: ["Power Apps", "Power Automate", "SharePoint"],
   },
+  {
+    index: "D",
+    title: "Software Development",
+    tag: "Developer",
+    body: "I design, build and ship web products end to end — front end, APIs, database and deploy. Tribuna, Tribune and Kinton Loyalty are live in production, built with React, TypeScript and Node.js.",
+    items: ["React / React Native", "TypeScript & Node.js APIs", "PostgreSQL · PWA · Vercel"],
+  },
 ];
 
 const EXPERIENCE = [
@@ -98,10 +101,10 @@ const EXPERIENCE = [
   },
   {
     period: "2025 — now",
-    role: "Full-stack product builder",
-    place: "Tribuna · Tribune · Kinton",
+    role: "Full-stack developer",
+    place: "Tribuna · Tribune · Kinton Loyalty",
     detail:
-      "Designing, building and shipping web products end to end with React, TypeScript and Node.js.",
+      "Designing, building and shipping web products end to end — React, TypeScript, Node.js and PostgreSQL, deployed and live in production.",
   },
   {
     period: "2023 — 2025",
@@ -190,18 +193,19 @@ export default function App() {
         <section className="hero">
           <div className="hero__text">
             <p className="eyebrow" data-reveal>
-              IT Business Systems Analyst — Polytarp Products
+              Software Developer &amp; IT Business Systems Analyst — Toronto
             </p>
             <h1 className="hero__title" data-reveal>
               Vitor Latorraca
-              <span className="hero__statement">Business systems, built like products.</span>
+              <span className="hero__statement">Developer first. Business systems, built like products.</span>
             </h1>
             <p className="hero__lede" data-reveal>
-              I turn business data and processes into systems people actually
-              use — <strong>Power BI</strong> dashboards,{" "}
-              <strong>Epicor Kinetic</strong> and{" "}
-              <strong>Power Platform</strong> solutions by day, and shipped web
-              products with React, TypeScript and Node.js.
+              I&apos;m a developer who ships: <strong>React</strong>,{" "}
+              <strong>TypeScript</strong> and <strong>Node.js</strong>{" "}
+              products live in production — Tribuna, Tribune and Kinton
+              Loyalty — and, at Polytarp Products, <strong>Power BI</strong>{" "}
+              dashboards, <strong>Epicor Kinetic</strong> and{" "}
+              <strong>Power Platform</strong> systems people actually use.
             </p>
             <div className="hero__actions" data-reveal>
               <a className="btn btn--solid" href="#work">
@@ -214,18 +218,19 @@ export default function App() {
           </div>
           <aside className="hero__index" data-reveal aria-label="Index">
             <p><span>Currently</span>Polytarp Products, Toronto</p>
-            <p><span>Focus</span>BI · ERP · Power Platform</p>
-            <p><span>Also</span>Tribuna · Tribune · Kinton</p>
+            <p><span>Focus</span>Software development · BI · ERP</p>
+            <p><span>Building</span>Tribuna · Tribune · Kinton Loyalty</p>
+            <p><span>Stack</span>React · TypeScript · Node.js</p>
             <p><span>Languages</span>PT · EN · ES · FR learning</p>
           </aside>
         </section>
 
         <section className="proof" aria-label="Proof points">
           {[
+            ["3", "products live in production"],
+            ["50+", "public repositories on GitHub"],
             ["4", "Power BI workspaces administered"],
             ["CA + US", "Sales Overview coverage"],
-            ["2", "football products in production"],
-            ["Dean's List", "Georgian College, 2024"],
           ].map(([big, small]) => (
             <div className="proof__item" key={small} data-reveal>
               <strong>{big}</strong>
@@ -302,12 +307,13 @@ export default function App() {
         {/* ---------- Systems ---------- */}
         <section className="section section--dark" id="systems">
           <header className="section__head" data-reveal>
-            <p className="eyebrow">02 — At Polytarp Products</p>
-            <h2>Business systems, clearly presented.</h2>
+            <p className="eyebrow">02 — Systems &amp; development</p>
+            <h2>Developer by craft, analyst by role.</h2>
             <p className="section__lede">
-              Toronto-based IT Business Systems Analyst since September 2026.
-              Three systems, one job: make the business easier to see and
-              easier to run.
+              Toronto-based software developer and IT Business Systems
+              Analyst at Polytarp Products since September 2026. Code,
+              dashboards and ERP — one job: make the business easier to see
+              and easier to run.
             </p>
           </header>
           <div className="systems">
@@ -344,6 +350,13 @@ export default function App() {
                 is probably why I care as much about the process as the code.
               </p>
               <p>
+                I&apos;m a developer before anything else: JavaScript,
+                TypeScript, React and React Native on the front end, Node.js
+                APIs and PostgreSQL / MySQL / SQL Server behind them — plus
+                PHP, Python and Java in the toolbox. I ship whole products,
+                from first sketch to production deploy.
+              </p>
+              <p>
                 Today I split my time between business systems at Polytarp
                 Products and building products of my own. I work in English and Portuguese, speak intermediate Spanish, and I'm learning French.
               </p>
@@ -374,7 +387,7 @@ export default function App() {
           <h2 className="contact__title" data-reveal>
             Let's talk
             <br />
-            systems &amp; products.
+            software &amp; systems.
           </h2>
           <a className="contact__email" href={`mailto:${EMAIL}`} data-reveal>
             {EMAIL} <Arrow />

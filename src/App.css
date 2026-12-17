@@ -453,7 +453,7 @@ a:hover .arrow {
 }
 .systems {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: clamp(1.5rem, 4vw, 3.5rem);
 }
 .system {
