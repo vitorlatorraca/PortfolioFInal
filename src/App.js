@@ -19,7 +19,7 @@ const PROJECTS = [
     kind: "Brazilian football — social newspaper",
     year: "2025 — now",
     description:
-      "The newspaper that talks: social feed, Meu Clube overview, transfer market (Vai e Vem), TransferReality squad building, rumours validated by fans and a public feed-ranking law — installable as an app."
+      "The newspaper that talks: social feed, Meu Clube overview, transfer market (Vai e Vem), TransferReality squad building, rumours validated by fans and a public feed-ranking law — installable as an app.",
     stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "PWA"],
     live: "https://atribuna.vercel.app",
     code: "https://github.com/vitorlatorraca/futtwitter",
@@ -33,7 +33,7 @@ const PROJECTS = [
     kind: "English football — social newspaper",
     year: "2026 — now",
     description:
-      "Tribuna's sibling for English football — not a translation, a second product: app-first hub, social feed and a complete transfers page, sharing the core without sharing the culture."
+      "Tribuna's sibling for English football — not a translation, a second product: app-first hub, social feed and a complete transfers page, sharing the core without sharing the culture.",
     stack: ["TypeScript", "React", "Node.js"],
     live: "https://tribune-umber.vercel.app",
     code: "https://github.com/vitorlatorraca/tribune",
